@@ -17,8 +17,6 @@
 > > 
 > > 2.3 The Database
 
-***
-
 
 3. Requirements
 > > 3.1 UI Requirements
