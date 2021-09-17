@@ -1,31 +1,34 @@
 
 ***
 # Welcome to the FS-CSCI150-F21-Team9 wiki!
-1. Introduction
-> > 1.1 Purpose: 
-> > The project that our group decided upon is a task manager web application, called Pawlender. This web application will have many features and will be oriented towards fresno state students by having the fresno state schedule (all events) automatically synced to the task manager. 
-> > 
-> > 1.2 Scope:
-> > Some of the main features of this web application will be automatic calendar updates: sporting events, important dates, it will be linked to the students fresno state mail. This application will also have a schedule feature along with alerts/reminders, there will also be a section for note taking and have an option to create lists, the final feature will be a progress bar/ring that will display words of encouragement and will fill up as the student completes daily tasks. 
-> > 	
-> > 1.3 Definitions
-
-2. Description
-> > s2.1 The Client
-> > 
-> > 2.2 The Server
-> > 
-> > 2.3 The Database
-
-
-3. Requirements
-> > 3.1 UI Requirements
+## 1. Introduction
+> > ### 1.1 Purpose: 
 > >
-> > 3.2 Functional Requirements
+> > The project that our group decided upon is a task manager web application, called Pawlender. This web application will have many features and will be oriented towards Fresno State students by having the Fresno State schedule (all events) automatically synced to the task manager. 
+> > 
+> > ### 1.2 Scope:
 > >
-> > 3.3 Non-functional Requirements
+> > Some of the main features of this web application will be automatic calendar updates: sporting events, important dates, it will be linked to the students Fresno State mail. This application will also have a schedule feature along with alerts/reminders, there will also be a section for note taking and have an option to create lists, the final feature will be a progress bar/ring that will display words of encouragement and will fill up as the student completes daily tasks. 
+> > 
+> >	
+> > ### 1.3 Definitions:
 
-4. Prioritization
+## 2. Description
+> > ### s2.1 The Client
+> > 
+> > ### 2.2 The Server
+> > 
+> > ### 2.3 The Database
+
+
+## 3. Requirements
+> > ### 3.1 UI Requirements
+> >
+> > ### 3.2 Functional Requirements
+> >
+> > ### 3.3 Non-functional Requirements
+
+## 4. Prioritization
 > > | Week | Back End | Front End |
 > > | --- | --- | --- |
 > > | 9/14 | Php, MySQL, Python | JavaScript, HTML, CSS |
