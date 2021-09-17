@@ -26,9 +26,9 @@
 > > 3.3 Non-functional Requirements
 
 4. Prioritization
-| Week | Back End | Front End |
-| --- | --- | --- |
-| 9/14 | Php, MySQL, Python | JavaScript, HTML, CSS |
+> > | Week | Back End | Front End |
+> > | --- | --- | --- |
+> > | 9/14 | Php, MySQL, Python | JavaScript, HTML, CSS |
 
 
 5. Diagrams
