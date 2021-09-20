@@ -14,7 +14,7 @@
 > > ### 1.3 Definitions:
 
 ## 2. Description
-> > ### s2.1 The Client
+> > ### 2.1 The Client
 > > The website is our client and it stores the users' information. Once the users logged into the website, they can choose which features they will be using. The data input by the users will be store in a database and users can share their data to other users. 
 > > 
 > > ### 2.2 The Server
