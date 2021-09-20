@@ -15,11 +15,12 @@
 
 ## 2. Description
 > > ### s2.1 The Client
+> > The website is our client and it stores the users' information. Once the users logged into the website, they can choose which features they will be using. The data input by the users will be store in a database and users can share their data to other users. 
 > > 
 > > ### 2.2 The Server
 > > 
 > > ### 2.3 The Database
-
+> > The database stores users' information. When users logged in to their account, the data previously stored will be displayed. The database will store the users' log in information, the schedule that they created, and the notes they made.
 
 ## 3. Requirements
 > > ### 3.1 UI Requirements
