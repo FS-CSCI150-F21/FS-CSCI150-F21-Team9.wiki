@@ -23,7 +23,7 @@
 > > The database stores users' information. When users logged in to their account, the data previously stored will be displayed. The database will store the users' log in information, the schedule that they created, and the notes they made.
 
 ## 3. Requirements
-> > ### 3.1 UI Requirements
+> > ### 3.1 UI Requirements (Home page, sign up/login page, calendar page, notes page, progress bar)
 > >
 > > ### 3.2 Functional Requirements
 > >
