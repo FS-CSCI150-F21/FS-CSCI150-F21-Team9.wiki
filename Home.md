@@ -34,6 +34,9 @@
 > > ### 3.2 Functional Requirements
 > >
 > > ### 3.3 Non-functional Requirements
+> > > > 3.3.1 NFR1 
+> > > > >* ID: Performance
+> > > > >* Description: Web Page is loaded based on the internet connection from the user, and depending on the webpage they are in, some pages may require more loading time depending on the content they display.
 
 ## 4. Prioritization
 > > | Week | Back End | Front End |
