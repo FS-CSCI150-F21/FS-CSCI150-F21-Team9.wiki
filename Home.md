@@ -45,4 +45,3 @@
 
 
 ## 5. Diagrams
-![](https://wireframe.cc/uSN8ac)
