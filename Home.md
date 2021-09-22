@@ -23,7 +23,10 @@
 > > The database stores users' information. When users logged in to their account, the data previously stored will be displayed. The database will store the users' log in information, the schedule that they created, and the notes they made.
 
 ## 3. Requirements
-> > ### 3.1 UI Requirements (Home page, sign up/login page, calendar page, notes page, progress bar)
+> > ### 3.1 UI Requirements: Home page, sign up page, login page, calendar page, notes page, progress bar,
+
+> > ### Upon running the IP address, a window will display the sign up/login page. On the left side of the page, it will prompt the user for a > > ### username and password and save it to the database. On the right side, it will display a slideshow of the features provided (i.e. calendar, > > ### notes). After signing in, the user will be redirected to the home page which displays snippets of both the calendar and notes features that > > ### redirect the user to the feature upon clicking on it.
+
 > >
 > > ### 3.2 Functional Requirements
 > >
