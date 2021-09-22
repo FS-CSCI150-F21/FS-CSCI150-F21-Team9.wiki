@@ -1,4 +1,3 @@
-
 ***
 # Welcome to the FS-CSCI150-F21-Team9 wiki!
 ## 1. Introduction
@@ -46,3 +45,4 @@
 
 
 ## 5. Diagrams
+![](https://wireframe.cc/uSN8ac)
