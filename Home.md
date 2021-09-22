@@ -45,4 +45,4 @@
 
 
 ## 5. Diagrams
-![Login Page](wiki-img/login-page.PNG)
+![Login Page](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/login-page.PNG)
