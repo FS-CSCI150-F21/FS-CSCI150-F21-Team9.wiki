@@ -40,8 +40,8 @@
 ## 4. Prioritization
 > > | Week | Back End | Front End |
 > > | --- | --- | --- |
-> > | 9/14 | Php, MySQL, Python | JavaScript, HTML, CSS |
-> > | 9/21 | MySQL SetUp | Web Page Layout |
+> > | 9/14 | Php, FireBase, Python | JavaScript, HTML, CSS |
+> > | 9/21 | FireBase SetUp | Web Page Layout |
 
 
 ## 5. Diagrams
