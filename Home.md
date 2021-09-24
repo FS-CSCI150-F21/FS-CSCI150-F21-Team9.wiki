@@ -10,7 +10,7 @@ Some of the main features of this web application will be automatic calendar upd
 ### 1.3 Definitions:
 Calendar: Monthly view of student’s events. 
 Task Manager: Section that allows users to record ideas or events. 
-Progress Bar: A bar across the screen that shows progress of our daily goals. Intended to motivate users to complete their tasks.
+Progress Bar: A bar across the screen that shows the progress of our daily goals. Intended to motivate users to complete their tasks.
 Daily Tasks: Section on the calendar page that shows tasks. 
  
 
@@ -21,14 +21,14 @@ Daily Tasks: Section on the calendar page that shows tasks.
 > > ### 2.2 The Server
 > > 
 > > ### 2.3 The Database
-> > The database stores users' information. When users logged in to their account, the data previously stored will be displayed. The database will store the users' log in information, the schedule that they created, and the notes they made.
+> > The database stores users' information. When users logged in to their account, the data previously stored will be displayed. The database will store the users' log-in information, the schedule that they created, and the notes they made.
 
 ## 3. Requirements
 > > ### 3.1 UI Requirements: Home page, sign up page, login page, calendar page, notes page, progress bar,
 > >
-> > Upon running the IP address, a window will display the sign up/login page. On the left side of the page, it will prompt the user for a 
+> > Upon running the IP address, a window will display the sign-up/login page. On the left side of the page, it will prompt the user for a 
 > >  username and password and save it to the database. On the right side, it will display a slideshow of the features provided (i.e. calendar, 
-> > notes). After signing in, the user will be redirected to the home page which displays snippets of both the calendar and notes features that 
+> > taskbar). After signing in, the user will be redirected to the home page which displays snippets of both the calendar and taskbar features that 
 > >  redirect the user to the feature upon clicking on it.
 > >
 > >
