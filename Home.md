@@ -10,7 +10,7 @@ Some of the main features of this web application will be automatic calendar upd
 ### 1.3 Definitions:
 Calendar: Monthly view of student’s events. 
 Task Manager: Section that allows users to record ideas or events. 
-Progress Bar: A bar across the screen that shows progress of the task manager. Intended to motivate users to complete their tasks.
+Progress Bar: A bar across the screen that shows progress of our daily goals. Intended to motivate users to complete their tasks.
 Daily Tasks: Section on the calendar page that shows tasks. 
  
 
@@ -33,7 +33,30 @@ Daily Tasks: Section on the calendar page that shows tasks.
 > >
 > >
 > > ### 3.2 Functional Requirements
+> > > > 3.2.1 ID: FD1
+> > > > >* Login page
+> > > > >* Description: prompt user to login or sign up in order to allow users to use the features of the website.
+> > > > >* Rationale: To store the user authentication and display the data previously saved by the user.
+> > > > >* Dependency: N/A
 > >
+> >
+> > > > 3.2.2 ID: FD2
+> > > > >* Home page
+> > > > >* Description: Home page for the website after users logged in.
+> > > > >* Rationale: It lets users choose which page they want to use.
+> > > > >* Dependency: FD1
+> >
+> >
+> > > > 3.2.3 ID: FD2
+> > > > >* Schedule page
+> > > > >* Description: Display calendar, schedule and task. Users can create their own schedule and tasks. They can also share their schedule with other users.
+> > > > >* Rationale: Allow users to make schedules or create tasks quickly and share with other users
+> > > > >* Dependency: FD2
+> >
+> > 
+
+
+
 > > ### 3.3 Non-functional Requirements
 > > > > 3.3.1 NFR1 
 > > > > >* ID: Performance
