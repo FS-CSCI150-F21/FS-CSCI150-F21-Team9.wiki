@@ -8,6 +8,11 @@ The project that our group decided upon is a task manager web application, calle
 Some of the main features of this web application will be automatic calendar updates: sporting events, important dates, it will be linked to the students Fresno State mail. This application will also have a schedule feature along with alerts/reminders, there will also be a section for note taking and have an option to create lists, the final feature will be a progress bar/ring that will display words of encouragement and will fill up as the student completes daily tasks. 
 
 ### 1.3 Definitions:
+Calendar: Monthly view of student’s events. 
+Task Manager: Section that allows users to record ideas or events. 
+Progress Bar: A bar across the screen that shows progress of our daily goals. Intended to motivate users to complete their tasks.
+Daily Tasks: Section on the calendar page that shows tasks. 
+ 
 
 ## 2. Description
 > > ### 2.1 The Client
