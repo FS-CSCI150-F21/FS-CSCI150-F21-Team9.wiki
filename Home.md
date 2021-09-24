@@ -10,7 +10,7 @@ Some of the main features of this web application will be automatic calendar upd
 ### 1.3 Definitions:
 Calendar: Monthly view of student’s events. 
 Task Manager: Section that allows users to record ideas or events. 
-Progress Bar: A bar across the screen that shows progress of our daily goals. Intended to motivate users to complete their tasks.
+Progress Bar: A bar across the screen that shows progress of the task manager. Intended to motivate users to complete their tasks.
 Daily Tasks: Section on the calendar page that shows tasks. 
  
 
