@@ -24,49 +24,44 @@ Daily Tasks: Section on the calendar page that shows tasks.
 > The database stores users' information. When users logged in to their account, the data previously stored will be displayed. The database will store the users' log-in information, the schedule that they created, and the notes they made.
 
 ## 3. Requirements
-> > ### 3.1 UI Requirements: Home page, sign up page, login page, calendar page, notes page, progress bar,
-> >
-> > Upon running the IP address, a window will display the sign-up/login page. On the left side of the page, it will prompt the user for a 
-> >  username and password and save it to the database. On the right side, it will display a slideshow of the features provided (i.e. calendar, 
-> > taskbar). After signing in, the user will be redirected to the home page which displays snippets of both the calendar and taskbar features that 
-> >  redirect the user to the feature upon clicking on it.
-> >
-> >
-> > ### 3.2 Functional Requirements
-> > > > 3.2.1 ID: FD1
-> > > > >* Login page
-> > > > >* Description: prompt user to login or sign up in order to allow users to use the features of the website.
-> > > > >* Rationale: To store the user authentication and display the data previously saved by the user.
-> > > > >* Dependency: N/A
-> >
-> >
-> > > > 3.2.2 ID: FD2
-> > > > >* Home page
-> > > > >* Description: Home page for the website after users logged in.
-> > > > >* Rationale: It lets users choose which page they want to use.
-> > > > >* Dependency: FD1
-> >
-> >
-> > > > 3.2.3 ID: FD3
-> > > > >* Schedule page
-> > > > >* Description: Display calendar, schedule and task. Users can create their own schedule and tasks. They can also share their schedule with other users.
-> > > > >* Rationale: Allow users to make schedules or create tasks quickly and share with other users
-> > > > >* Dependency: FD2
-> >
-> > 
+> ### 3.1 UI Requirements: Home page, sign up page, login page, calendar page, notes page, progress bar,
+>
+> Upon running the IP address, a window will display the sign-up/login page. On the left side of the page, it will prompt the user for a 
+> username and password and save it to the database. On the right side, it will display a slideshow of the features provided (i.e. calendar, 
+> taskbar). After signing in, the user will be redirected to the home page which displays snippets of both the calendar and taskbar features that 
+> redirect the user to the feature upon clicking on it.
+> 
+> 
+> ### 3.2 Functional Requirements
+> > 3.2.1 ID: FD1
+> > Login page
+> > Description: prompt user to login or sign up in order to allow users to use the features of the website.
+> > Rationale: To store the user authentication and display the data previously saved by the user.
+> > Dependency: N/A
+> 
+> > 3.2.2 ID: FD2
+> > Home page
+> > Description: Home page for the website after users logged in.
+> > Rationale: It lets users choose which page they want to use.
+> > Dependency: FD1
+> 
+> > 3.2.3 ID: FD3
+> > Schedule page
+> > Description: Display calendar, schedule and task. Users can create their own schedule and tasks. They can also share their schedule with other users.
+> > Rationale: Allow users to make schedules or create tasks quickly and share with other users
+> > Dependency: FD2
 
 
-
-> > ### 3.3 Non-functional Requirements
-> > > > 3.3.1 NFR1 
-> > > > >* ID: Performance
-> > > > >* Description: Web Page is loaded based on the internet connection from the user, and depending on the webpage they are in, some pages may require more loading time depending on the content they display.
+> ### 3.3 Non-functional Requirements
+> > 3.3.1 NFR1 
+> >ID: Performance
+> > Description: Web Page is loaded based on the internet connection from the user, and depending on the webpage they are in, some pages may require more loading time depending on the content they display.
 
 ## 4. Prioritization
-> > | Week | Back End | Front End |
-> > | --- | --- | --- |
-> > | 9/14 | Php, FireBase, Python | JavaScript, HTML, CSS |
-> > | 9/21 | FireBase SetUp | Web Page Layout |
+ | Week | Back End | Front End |
+ | --- | --- | --- |
+ | 9/14 | Php, FireBase, Python | JavaScript, HTML, CSS |
+ | 9/21 | FireBase SetUp | Web Page Layout |
 
 
 ## 5. Diagrams
