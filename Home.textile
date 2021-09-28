@@ -71,14 +71,18 @@ redirect the user to the feature upon clicking on it.
 
 <h2> 5. Diagrams </h2>
 <h3> Wireframe </h3>
+
+<h4> Login Page </h4>
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/login-page.PNG!
-<h2> Login Page </h2>
 
+
+<h4> Home Page </h4>
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/home-page.PNG!
-<h2> Home Page </h2>
 
+
+<h4> Schedule Page </h4>
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/schedule-page.PNG!
-<h2> Schedule Page </h2>
 
+
+<h4> Task Board Page </h4>
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/task-board.PNG!
-<h2> Task Board Page </h2>
