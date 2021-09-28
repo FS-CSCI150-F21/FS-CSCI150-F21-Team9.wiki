@@ -63,6 +63,7 @@ Upon running the IP address, a window will display the sign-up/login page. On th
 | --- | --- | --- |
 | 9/14 | Php, FireBase, Python | JavaScript, HTML, CSS |
 | 9/21 | FireBase SetUp | Web Page Layout |
+| 9/26 | Backend Research | Home/Login Page Design|
 
 ***
 
