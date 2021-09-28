@@ -28,10 +28,7 @@ The database stores users' information. When users logged in to their account, t
 <h2> 3. Requirements </h2>
 <h3> UI Requirements: </h3>
 Home page, sign up page, login page, calendar page, notes page, progress bar
-Upon running the IP address, a window will display the sign-up/login page. On the left side of the page, it will prompt the user for a 
-username and password and save it to the database. On the right side, it will display a slideshow of the features provided (i.e. calendar, 
-taskbar). After signing in, the user will be redirected to the home page which displays snippets of both the calendar and taskbar features that 
-redirect the user to the feature upon clicking on it.
+Upon running the IP address, a window will display the sign-up/login page. On the left side of the page, it will prompt the user for a username and password and save it to the database. On the right side, it will display a slideshow of the features provided (i.e. calendar, taskbar). After signing in, the user will be redirected to the home page which displays snippets of both the calendar and taskbar features that redirect the user to the feature upon clicking on it.
  
 <h3> Functional Requirements </h3>
 * ID: FD1
