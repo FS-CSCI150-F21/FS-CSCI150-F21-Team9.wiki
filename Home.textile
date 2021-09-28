@@ -70,7 +70,7 @@ Upon running the IP address, a window will display the sign-up/login page. On th
 <h3> Wireframe </h3>
 
 <h4> Login Page </h4>
-!https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/login-page.PNG!
+wiki-img/LoginWirefram.png
 
 
 <h4> Home Page </h4>
