@@ -27,15 +27,14 @@ Firebase stores users' information. When users log in to their account, the data
 
 <h2> 3. Requirements </h2>
 <h3> UI Requirements: </h3>
-Home page, sign up page, login page, calendar page, notes page, progress bar
-Upon running the IP address, a window will display the sign-up/login page. On the left side of the page, it will prompt the user for a username and password and save it to the firebase. On the right side, it will display a slideshow of the features provided (i.e. calendar, taskbar). After signing in, the user will be redirected to the home page which displays snippets of both the calendar and taskbar features that redirect the user to the feature upon clicking on it.
+Upon running the IP address, a window will display the register/login page. On the left side of the page, it will prompt the user for a username and password and save it to the firebase. On the right side, it will display a slideshow of the features provided (i.e. calendar, taskbar) by the web application to give the user an insight on how the application works. After signing in, the user will be redirected to the home page which displays snippets of both the calendar and taskbar features that redirect the user to the feature upon clicking on it.
  
 <h3> Functional Requirements </h3>
 * ID: FD1
  Login page
- Description: prompt user to login or sign up in order to allow users to use the features of the website.
+ Description: Prompt user to login or sign up in order to allow users to use the features of the website.
  Rationale: To store the user authentication and display the data previously saved by the user.
- Dependency: N/A
+ Dependency: FireBase (yet to be added to Functional Requirements, will be updated after it is added)
 
 * ID: FD2
  Home page
