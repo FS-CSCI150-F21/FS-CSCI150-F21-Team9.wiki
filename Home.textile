@@ -1,7 +1,7 @@
 <h1> Welcome to the FS-CSCI150-F21-Team9 wiki! </h1>
 <h2> 1. Introduction </h2>
 <h3> Purpose </h3>
-The project that our group decided upon is a task manager web application, called Pawlender. This web application will have many features and will be oriented towards Fresno State students by having the Fresno State schedule (all events) automatically synced to the task manager. 
+The project that our group decided upon is a task manager web application, called Pawlender. This web application will feature organizational tools. Users will have access to an interactive calendar with different views, e.g. day, month, annual view. Users will also have access to a task manger. Application will be oriented towards Fresno State students by having the Fresno State schedule (all events) automatically synced to the task manager. 
 
 <h3> Scope </h3>
 Some of the main features of this web application will be automatic calendar updates: sporting events, important dates, it will be linked to the students Fresno State mail. This application will also have a schedule feature along with alerts/reminders, there will also be a section for note taking and have an option to create lists, the final feature will be a progress bar/ring that will display words of encouragement and will fill up as the student completes daily tasks. 
