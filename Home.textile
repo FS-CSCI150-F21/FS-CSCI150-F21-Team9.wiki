@@ -16,7 +16,7 @@ Daily Tasks : Section on the calendar page that shows tasks.
 
 <h2> 2. Description </h2>
 <h3> The Client </h3>
-The website is our client and it stores the users' information. Once the users log into the website, they can choose which features they will be using. The data input by the users will be store in a database and users can share their data to other users. 
+The client uses the website and it stores the users' information. Once the users log into the website, they can choose which features they will be using. The data input by the users will be store in a database and users can share their data to other users. 
  
 <h3> The Server </h3>
  
