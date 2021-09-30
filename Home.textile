@@ -48,6 +48,12 @@ Upon running the IP address, a window will display the register/login page. On t
  Rationale: Allow users to make schedules or create tasks quickly and share with other users
  Dependency: FD2
 
+* ID: FD4
+ Task Board page
+ Description: Display the tasks that users create, users can mark the tasks that they completed or add tasks if needed.
+ Rationale: To remind the users to complete their tasks they created.
+ Dependency: FD2
+
 
 <h3> Non-functional Requirements </h3>
 *  NFR1 
