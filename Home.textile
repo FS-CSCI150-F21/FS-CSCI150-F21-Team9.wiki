@@ -9,7 +9,7 @@ When students sign up with the Fresno State email, the web application will add 
 <h3> 1.3 Definitions </h3>
 Events: Saves date, time, and description of events. A component of the calendar.
 Calendar : Allows students to create events. Daily, weekly, or monthly view of student’s events. 
-Task Manager : Section that allows users to create and stores tasks without set dates and times. Has the ability to organize tasks by priority, users may create categories and organize their tasks into those categories (ex: complete by Friday, complete soon, complete if free). 
+Task Manager : Section that allows users to create and stores tasks without set dates and times. Users have the ability to organize tasks by priority, users may create categories and organize their tasks into those categories (ex: complete by Friday, complete soon, complete if free). Users have the option to set estimated completion times on their tasks so that the application can suggest times to complete the task by searching for open gaps in the users calendar.
 Progress Bar : A bar on the task manager page that shows the progress of daily tasks. Intended to motivate users to complete their tasks.
 
  
@@ -17,7 +17,7 @@ Progress Bar : A bar on the task manager page that shows the progress of daily t
 
 <h2> 2. Description </h2>
 <h3> 2.1 The Client </h3>
-The client uses the website and it stores the users' information. Once the users log into the website, they can choose which features they will be using. The data input by the users will be store in a firebase and users can share their data to other users. 
+The client uses the website and it stores the users' information. Once the users log into the website, they can choose which features they will be using. The data input by the users will be store in a Firebase and users can share their data to other users. 
  
 <h3> 2.2 The Database (Firebase) </h3>
 Firebase stores users' information. When users log in to their account, the data previously stored will be displayed. Firebase will store the users' log-in information, the schedule that they created, and the notes they made.
@@ -43,12 +43,12 @@ Upon running the IP address, a window will display the register/login page. On t
  
 * ID: FD3
  Schedule page
- Description: Display calendar, schedule and task. Users can create their own schedule and tasks. They can also share their schedule with other users.
+ Description: Display calendar and tasks. Users can create their own schedule and tasks. They can also share their schedule with other users.
  Rationale: Allow users to make schedules or create tasks quickly and share with other users
  Dependency: FD2
 
 * ID: FD4
- Task Board page
+ Task Manager page
  Description: Display the tasks that users create, users can mark the tasks that they completed or add tasks if needed.
  Rationale: To remind the users to complete their tasks they created.
  Dependency: FD2
