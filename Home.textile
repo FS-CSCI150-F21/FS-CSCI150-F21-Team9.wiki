@@ -46,18 +46,24 @@ Upon running the IP address, a window will display the register/login page. On t
  Description: Home page for the website after users logged in.
  Rationale: It lets users choose which page they want to use.
  Dependency: FD1
- 
-* ID: FD4
- Schedule page
- Description: Display calendar and tasks. Users can create their own schedule and tasks. They can also share their schedule with other users.
- Rationale: Allow users to make schedules or create tasks quickly and share with other users
- Dependency: FD2
 
+* ID: FD4
+ Google calendar
+ Description: Display the day. month, and year in the calendar page. It allows user to create their schedules.
+ Rationale: Provide user to display the date and create schedule.
+ Dependency: FD2
+ 
 * ID: FD5
+ Calendar page
+ Description: Display calendar and schedules of the day when user click on that day. Users can create their own schedule for the day. They can also share their schedule with other users.
+ Rationale: Allow users to make schedules quickly and share with other users
+ Dependency: FD3
+
+* ID: FD6
  Task Manager page
  Description: Display the tasks that users create, users can mark the tasks that they completed or add tasks if needed.
  Rationale: To remind the users to complete their tasks they created.
- Dependency: FD2
+ Dependency: FD3
 
 
 <h3> 3.3 Non-functional Requirements </h3>
