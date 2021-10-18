@@ -80,6 +80,10 @@ Upon running the IP address, a window will display the register/login page. On t
 | 9/14 | Php, FireBase, Python | JavaScript, HTML, CSS |
 | 9/21 | FireBase SetUp | Web Page Layout |
 | 9/26 | Backend Research | Home/Login Page Design|
+| 10/03| WireFrames       | Firebase |
+| 10/10| Card Sorting     |Firebase Auth|
+|10/18 | Creating of Pages |Firebase Auth|
+
 
 ***
 
