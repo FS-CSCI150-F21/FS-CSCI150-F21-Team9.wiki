@@ -105,10 +105,10 @@ Upon running the IP address, a window will display the register/login page. On t
 <h4> Task Board Page </h4>
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/task-board.PNG!
 
-<h3> 5.2 UML </h3>
-<h4> Use Case Diagram </h4> 
+<h3> 5.2 Use Case Diagram </h3> 
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/UML-Use-Case.png!
 
-<h4> Class Diagram </h4>
+
+<h3> 5.3 Class Diagram </h3> 
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/9fc3d6f9cfef2f35e3d2116ed702a185f17921c5/wiki-img/UML%20Class.png!
 
