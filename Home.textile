@@ -104,7 +104,8 @@ Upon running the IP address, a window will display the register/login page. On t
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/b021aabfcbfd4a00fc89c7109b3e3334ac25ddae/wiki-img/LoginWirefram.png!
 
 <h4> Home Page </h4>
-!https://raw.githubusercontent.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/main/wiki-img/homepage_wireframe.PNG!
+!https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/home-page.PNG!
+!https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/home-page2.PNG!
 
 <h4> Task Board Page </h4>
 !https://raw.githubusercontent.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/main/wiki-img/task_board_initial.PNG!
