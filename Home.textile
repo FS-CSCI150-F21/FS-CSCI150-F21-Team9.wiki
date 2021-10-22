@@ -39,25 +39,25 @@ Upon running the IP address, a window will display the register/login page. On t
 
  
 <h3> 3.2 Functional Requirements </h3>
-# ID: FD1
+1. ID: FD1
  Login page
  Description: Prompt user to login or sign up in order to allow users to use the features of the website.
  Rationale: To store the user authentication and display the data previously saved by the user.
  Dependency: FD2 
 
-# ID: FD2
+2. ID: FD2
  Home page
  Description: Home page for the website after users logged in.
  Rationale: It lets users choose which page they want to use.
  Dependency: FD1
  
-# ID: FD3
- Calendar page
- Description: Display the day, month, and year in the calendar page. It allows user to create their schedules.
- Rationale: user gets an overall view of the scheduled activities
- Dependency: FD3
+3. ID: FD3
+   Calendar page
+   Description: Display the day, month, and year in the calendar page. It allows user to create their schedules.
+   Rationale: user gets an overall view of the scheduled activities
+   Dependency: FD3
 
-## ID: FD3.1
+ ID: FD3.1
  Display View
  Description: users are provided with a daily, weekly, or monthly view option.
  Rationale: users get to have more than one calendar view option
