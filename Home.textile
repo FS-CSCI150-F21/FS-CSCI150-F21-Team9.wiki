@@ -81,7 +81,7 @@ Upon running the IP address, a window will display the register/login page. On t
   Rationale: get information about the event
   Dependency: Firebase, FD1, FD2, FD3
 
-* * ID: FD3.3.1
+** ID: FD3.3.1
     Copy
     Description: events can be copied and pasted to other dates/times
     Rationale: multiple occurrences of the same event
