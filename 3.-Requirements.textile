@@ -1,12 +1,11 @@
 <h3> 3.1 UI Requirements: </h3>
 
-As soon as the page loads, the user will have to choose between logging into an existing account or registering for a new account. The login/registration page will require a username and password field. All usernames and passwords will be encrypted and stored in a database that is only accessible by the developers. Please refer to Wireframe Diagram in Section 5 for a flowchart how pages interact with each other.
+Upon running the IP address, the window will display the home page with the log in button and static images of the Calendar and Task Board that are linked to their respective pages. If the user attempts to access the Calendar or Task Board without signing in, they are redirected to the login page. After signing in, the user is directed back to the home page, where they can click on the Calendar or Task Board images to open their Calendar or Task Board. 
 
-Upon running the IP address, the window will display the home page with the log in button and static images of the Calendar and Task Board that are linked to their respective pages. If the user attempts to access the Calendar or Task Board without signing in, they are redirected to the login page. 
+View _Figure 5.2_ under section _"5. Diagrams"_ for a flowchart showing how the pages interact.
 
-prompt the user for a username and password and save it to the Firebase. On the right side, it will display a slideshow of the features provided (i.e. calendar, taskbar) by the web application to give the user an insight on how the application works. After signing in, the user will be redirected to the home page which displays snippets of both the calendar and taskbar features that redirect the user to the feature upon clicking on it.
 <h3> 3.1.2 UI Requirements: </h3>
-* UI Requirement
+* UI Requirements
 * Home Page 
 * Login Page 
 * Calendar Page 
