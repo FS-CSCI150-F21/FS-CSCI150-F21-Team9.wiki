@@ -69,11 +69,11 @@ Upon running the IP address, a window will display the register/login page. On t
   Rationale: have events in the calendar
   Dependency: Firebase, FD1, FD2, FD3
 	
-** ID: FD3.2.1
-   Alerts/Reminders
-   Description: users can activate reminder and alert options when they create an event
-   Rationale: get reminded of a deadline
-   Dependency: Firebase, FD1, FD2, FD3, FD3.2
+* * ID: FD3.2.1
+    Alerts/Reminders
+    Description: users can activate reminder and alert options when they create an event
+    Rationale: get reminded of a deadline
+    Dependency: Firebase, FD1, FD2, FD3, FD3.2
 
 * ID: FD3.3
   View Event
