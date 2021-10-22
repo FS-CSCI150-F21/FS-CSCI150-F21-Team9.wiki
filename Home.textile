@@ -69,7 +69,7 @@ Upon running the IP address, a window will display the register/login page. On t
   Rationale: have events in the calendar
   Dependency: Firebase, FD1, FD2, FD3
 	
-* ID: FD3.2.1
+** ID: FD3.2.1
   Alerts/Reminders
   Description: users can activate reminder and alert options when they create an event
   Rationale: get reminded of a deadline
@@ -81,7 +81,7 @@ Upon running the IP address, a window will display the register/login page. On t
   Rationale: get information about the event
   Dependency: Firebase, FD1, FD2, FD3
 
-* ID: FD3.3.1
+** ID: FD3.3.1
   Copy
   Description: events can be copied and pasted to other dates/times
   Rationale: multiple occurrences of the same event
@@ -99,7 +99,7 @@ Upon running the IP address, a window will display the register/login page. On t
   Rationale: remove unwanted/cancelled events
   Dependency: Firebase, FD1, FD2, FD3, FD3.3
 
-* *   ID: FD3.3.4
+* ID: FD3.3.4
   Edit
   Description: events date/time, description, and title can be changed at any time
   Rationale: accommodate any required changes
