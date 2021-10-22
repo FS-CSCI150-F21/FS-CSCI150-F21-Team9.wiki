@@ -81,7 +81,7 @@ Upon running the IP address, a window will display the register/login page. On t
   Rationale: get information about the event
   Dependency: Firebase, FD1, FD2, FD3
 
- bq. * ID:FD3.3333
+bq. * ID:FD3.3333
 
 * ID: FD3.3.1
   Copy
