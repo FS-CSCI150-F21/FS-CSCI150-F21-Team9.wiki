@@ -266,7 +266,7 @@ _Figure 4.1_: A returning user may view and edit their categories for tasks unde
 
 <h3> 5.2 Page Interaction Flowchart <h3>
 !https://raw.githubusercontent.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/main/wiki-img/Webpages%20Flowchart.PNG!
-_Figure 5_: The flowchart above depicts how the 
+_Figure 5_: The flowchart above depicts how a user can iterate through the webpages. 
 
 
 <h3> 5.3 Use Case Diagram </h3> 
