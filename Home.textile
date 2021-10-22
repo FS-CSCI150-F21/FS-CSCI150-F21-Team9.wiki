@@ -99,7 +99,7 @@ Upon running the IP address, a window will display the register/login page. On t
   Rationale: remove unwanted/cancelled events
   Dependency: Firebase, FD1, FD2, FD3, FD3.3
 
-* ID: FD3.3.4
+* *ID: FD3.3.4
   Edit
   Description: events date/time, description, and title can be changed at any time
   Rationale: accommodate any required changes
