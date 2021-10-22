@@ -173,8 +173,8 @@ Rationale: description and content of the selected category can be seen
 Dependency: Firebase, FD1, FD2, FD15
 
 <h3> 3.3 Non-functional Requirements </h3>
-NFR1 
-ID: Performance
+*ID: NFR1*
+Performance
 Description: Web Page is loaded based on the internet connection from the user, and depending on the webpage they are in, some pages may require more loading time depending on the content they display.
 
 ***
