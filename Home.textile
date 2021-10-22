@@ -57,120 +57,120 @@ Upon running the IP address, a window will display the register/login page. On t
    Rationale: user gets an overall view of the scheduled activities
    Dependency: FD3
 
-   - ID: FD3.1
-     Display View
-     Description: users are provided with a daily, weekly, or monthly view option.
-     Rationale: users get to have more than one calendar view option
-     Dependency: Firebase, FD1, FD2, FD3
+* ID: FD3.1
+  Display View
+  Description: users are provided with a daily, weekly, or monthly view option.
+  Rationale: users get to have more than one calendar view option
+  Dependency: Firebase, FD1, FD2, FD3
 
-## ID: FD3.2
-Create Event
-Description: users can create event by setting date/time, title, and description
-Rationale: have events in the calendar
-Dependency: Firebase, FD1, FD2, FD3
+* ID: FD3.2
+  Create Event
+  Description: users can create event by setting date/time, title, and description
+  Rationale: have events in the calendar
+  Dependency: Firebase, FD1, FD2, FD3
 	
-###  ID: FD3.2.1
-Alerts/Reminders
-Description: users can activate reminder and alert options when they create an event
-Rationale: get reminded of a deadline
-Dependency: Firebase, FD1, FD2, FD3, FD3.2
+* ID: FD3.2.1
+  Alerts/Reminders
+  Description: users can activate reminder and alert options when they create an event
+  Rationale: get reminded of a deadline
+  Dependency: Firebase, FD1, FD2, FD3, FD3.2
 
-## ID: FD3.3
-View Event
-Description: events in the calendar are shown in an enlarged pop-up window with description
-Rationale: get information about the event
-Dependency: Firebase, FD1, FD2, FD3
+* ID: FD3.3
+  View Event
+  Description: events in the calendar are shown in an enlarged pop-up window with description
+  Rationale: get information about the event
+  Dependency: Firebase, FD1, FD2, FD3
 
-###  ID: FD3.3.1
-Copy
-Description: events can be copied and pasted to other dates/times
-Rationale: multiple occurrences of the same event
-Dependency: Firebase, FD1, FD2, FD3, FD3.3
+* ID: FD3.3.1
+  Copy
+  Description: events can be copied and pasted to other dates/times
+  Rationale: multiple occurrences of the same event
+  Dependency: Firebase, FD1, FD2, FD3, FD3.3
 
-### ID: FD3.3.2
-Share
-Description: event can be shared with other users during/after its created
-Rationale: information is shareable
-Dependency: Firebase, FD1, FD2, FD3, FD3.3
+* ID: FD3.3.2
+  Share
+  Description: event can be shared with other users during/after its created
+  Rationale: information is shareable
+  Dependency: Firebase, FD1, FD2, FD3, FD3.3
 
-### ID: FD3.3.3
-Delete
-Description: events can be deleted 
-Rationale: remove unwanted/cancelled events
-Dependency: Firebase, FD1, FD2, FD3, FD3.3
+* ID: FD3.3.3
+  Delete
+  Description: events can be deleted 
+  Rationale: remove unwanted/cancelled events
+  Dependency: Firebase, FD1, FD2, FD3, FD3.3
 
-### ID: FD3.3.4
-Edit
-Description: events date/time, description, and title can be changed at any time
-Rationale: accommodate any required changes
-Dependency: Firebase, FD1, FD2, FD3, FD3.3
+* ID: FD3.3.4
+  Edit
+  Description: events date/time, description, and title can be changed at any time
+  Rationale: accommodate any required changes
+  Dependency: Firebase, FD1, FD2, FD3, FD3.3
 
-## ID: FD3.4
-Progress Bar
-Description: shows the completion of daily tasks
-Rationale: help keep track of daily progress
-Dependency: Firebase, FD1, FD2, FD3
+* ID: FD3.4
+  Progress Bar
+  Description: shows the completion of daily tasks
+  Rationale: help keep track of daily progress
+  Dependency: Firebase, FD1, FD2, FD3
 
-## ID: FD3.5
-Menu Bar
-Description: the link to the calendar and home page
-Rationale: user can navigate between task page, calendar page and home page
-Dependency: Firebase, FD1, FD2, FD3, FD4
+* ID: FD3.5
+  Menu Bar
+  Description: the link to the calendar and home page
+  Rationale: user can navigate between task page, calendar page and home page
+  Dependency: Firebase, FD1, FD2, FD3, FD4
 
-## ID: FD3.6
-Navigation Buttons
-Description: navigate between months, weeks, days 
-Rationale: user can go to previous or next
-Dependency: Firebase, FD1, FD2, FD3
+* ID: FD3.6
+  Navigation Buttons
+  Description: navigate between months, weeks, days 
+  Rationale: user can go to previous or next
+  Dependency: Firebase, FD1, FD2, FD3
 
 
-# ID: FD4
-Task Board 
-Description: displays the tasks that users create
-Rationale: carry out all task management tasks
-Dependency: Firebase, FD1, FD2, FD3
+4. ID: FD4
+   Task Board 
+   Description: displays the tasks that users create
+   Rationale: carry out all task management tasks
+   Dependency: Firebase, FD1, FD2, FD3
 
-## ID: FD4.1
-Create Tasks
-Description: new tasks can be created - connection to calendar is optional 
-Rationale: keep track of tasks that need to be completed
-Dependency: Firebase, FD1, FD2, FD4
+* ID: FD4.1
+  Create Tasks
+  Description: new tasks can be created - connection to calendar is optional 
+  Rationale: keep track of tasks that need to be completed
+  Dependency: Firebase, FD1, FD2, FD4
 	
-### ID: FD4.1.1
-Estimated Time
-Description: shows the time remaining for the task to be completed
-Rationale: gives user an idea of how soon the tasks need to be done 
-Dependency: Firebase, FD1, FD2, FD4, FD4.1
+* ID: FD4.1.1
+  Estimated Time
+  Description: shows the time remaining for the task to be completed
+  Rationale: gives user an idea of how soon the tasks need to be done 
+  Dependency: Firebase, FD1, FD2, FD4, FD4.1
 
-## ID: FD4.2
-Selected Tasks (View)
-Description: shows an enlarged view of the selected task
-Rationale: user can see more details about the task
-Dependency: Firebase, FD1, FD2, FD4
+* ID: FD4.2
+  Selected Tasks (View)
+  Description: shows an enlarged view of the selected task
+  Rationale: user can see more details about the task
+  Dependency: Firebase, FD1, FD2, FD4
 
-## ID: FD4.3
-Create Category
-Description: create different categories like classes, sports, grocery, miscellaneous etc.
-Rationale: better organization of tasks
-Dependency: Firebase, FD1, FD2, FD4
+* ID: FD4.3
+  Create Category
+  Description: create different categories like classes, sports, grocery, miscellaneous etc.
+  Rationale: better organization of tasks
+  Dependency: Firebase, FD1, FD2, FD4
 
-## ID: FD4.4
-Set Priority
-Description: user can set priority for their list of tasks
-Rationale: prioritize tasks based on urgency, importance, etc
-Dependency: Firebase, FD1, FD2, FD4
+* ID: FD4.4
+  Set Priority
+  Description: user can set priority for their list of tasks
+  Rationale: prioritize tasks based on urgency, importance, etc
+  Dependency: Firebase, FD1, FD2, FD4
 
-## ID: FD4.5
-Span Category Button
-Description: the button expands to show all categories 
-Rationale: user can see all categories and access desired one
-Dependency: Firebase, FD1, FD2, FD4
+* ID: FD4.5
+  Span Category Button
+  Description: the button expands to show all categories 
+  Rationale: user can see all categories and access desired one
+  Dependency: Firebase, FD1, FD2, FD4
 
-## ID: FD4.6
-Select Category
-Description: selected category is maximized and displayed on the screen
-Rationale: description and content of the selected category can be seen
-Dependency: Firebase, FD1, FD2, FD4
+* ID: FD4.6
+  Select Category
+  Description: selected category is maximized and displayed on the screen
+  Rationale: description and content of the selected category can be seen
+  Dependency: Firebase, FD1, FD2, FD4
 
 <h3> 3.3 Non-functional Requirements </h3>
 *  NFR1 
