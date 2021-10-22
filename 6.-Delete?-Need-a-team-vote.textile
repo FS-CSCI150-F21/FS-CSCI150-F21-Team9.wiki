@@ -28,10 +28,10 @@ Firebase stores users' information. When users log in to their account, the data
 <h2> 3. Requirements </h2>
 <h3> 3.1 UI Requirements: </h3>
 
-Upon running the IP address, the window will display the home page with the log in button and static images of the Calendar and Task Board that are linked to their respective pages. If the user attempts to access the Calendar or Task Board without signing in, they are redirected to the login page. After signing in, the user is directed back to the home page, where they can click on the Calendar or Task Board images to open their Calendar or Task Board. View Figure 5 under section "5. Diagrams" for a flowchart showing how the pages interact.
+Upon running the IP address, the window will display the home page with the log in button and static images of the Calendar and Task Board that are linked to their respective pages. If the user attempts to access the Calendar or Task Board without signing in, they are redirected to the login page. After signing in, the user is directed back to the home page, where they can click on the Calendar or Task Board images to open their Calendar or Task Board. View _Figure 5_ under section _"5. Diagrams"_ for a flowchart showing how the pages interact.
 
 <h3> 3.1.2 UI Requirements: </h3>
-* UI Requirement
+* UI Requirements
 * Home Page 
 * Login Page 
 * Calendar Page 
