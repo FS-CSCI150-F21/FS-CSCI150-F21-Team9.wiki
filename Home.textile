@@ -57,23 +57,23 @@ Upon running the IP address, a window will display the register/login page. On t
  Rationale: user gets an overall view of the scheduled activities
  Dependency: FD3
 
-   -ID: FD3.1
-   Display View
-   Description: users are provided with a daily, weekly, or monthly view option.
-   Rationale: users get to have more than one calendar view option
-   Dependency: Firebase, FD1, FD2, FD3
+* ID: FD3.1
+ Display View
+ Description: users are provided with a daily, weekly, or monthly view option.
+ Rationale: users get to have more than one calendar view option
+ Dependency: Firebase, FD1, FD2, FD3
 
-   -ID: FD3.2
-   Create Event
-   Description: users can create event by setting date/time, title, and description
-   Rationale: have events in the calendar
-   Dependency: Firebase, FD1, FD2, FD3
+* ID: FD3.2
+Create Event
+Description: users can create event by setting date/time, title, and description
+Rationale: have events in the calendar
+Dependency: Firebase, FD1, FD2, FD3
 	
-      ID: FD3.2.1
-      Alerts/Reminders
-      Description: users can activate reminder and alert options when they create an event
-      Rationale: get reminded of a deadline
-      Dependency: Firebase, FD1, FD2, FD3, FD3.2
+* ID: FD3.2.1
+Alerts/Reminders
+Description: users can activate reminder and alert options when they create an event
+Rationale: get reminded of a deadline
+Dependency: Firebase, FD1, FD2, FD3, FD3.2
 
    ID: FD3.3
    View Event
