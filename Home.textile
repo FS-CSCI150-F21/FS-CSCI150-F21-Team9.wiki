@@ -39,13 +39,13 @@ Upon running the IP address, a window will display the register/login page. On t
 
  
 <h3> 3.2 Functional Requirements </h3>
-1. ID: FD1
+ID: FD1
  Login page
  Description: Prompt user to login or sign up in order to allow users to use the features of the website.
  Rationale: To store the user authentication and display the data previously saved by the user.
  Dependency: FD2 
 
-2. ID: FD2
+ID: FD2
  Home page
  Description: Home page for the website after users logged in.
  Rationale: It lets users choose which page they want to use.
