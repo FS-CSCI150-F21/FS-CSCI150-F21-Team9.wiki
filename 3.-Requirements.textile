@@ -8,26 +8,29 @@ View _Figure 5.2_ under section _"5. Diagrams"_ for a flowchart showing how the 
 * *ID: UR1*
 Home Page
 Description: Gives the user access to the Calendar and Task Board, provides the purpose of the application, and allows the user to contact our team
-Rationale:
-Dependency: Firebase, FD1 
+Rationale: To help user to navigate to other pages or provide user about the page and the contact.
+View _Figure 5.1.1_ under section _"5 Diagrams"_ for the home page.
 
 * *ID: UR2*
 Login Page
 Description: Prompt user to login or sign up in order to allow users to use the features of the website.
 Rationale: To store the user authentication and display the data previously saved by the user.
-Dependency: Firebase, FD2
+Dependency: Firebase, UR1
+View _Figure 5.1.2_ under section _"5 Diagrams"_ for the login page.
 
 * *ID: UR3*
 Calendar page
 Description: Display the day, month, and year in the calendar page. It allows user to create their schedules.
 Rationale: user gets an overall view of the scheduled activities
-Dependency: FD3
+Dependency: Firebase, UR1, UR4
+View _Figure 5.1.4_ under section _"5 Diagrams"_ for the calendar page.
 
 * *ID: UR4*
 Task Board 
 Description: displays the tasks that users create
 Rationale: carry out all task management tasks
-Dependency: Firebase, FD1, FD2, FD3
+Dependency: Firebase, UR1, UR3
+View _Figure 5.1.3_ under section _"5 Diagrams"_ for the task board page.
 
  
 <h3> 3.2 Functional Requirements </h3>
@@ -36,149 +39,143 @@ Dependency: Firebase, FD1, FD2, FD3
 Log In Button
 Description: The user may sign into an existing account.
 Rationale: To save and display the user’s data.
-Dependency: Firebase, FD1
+Dependency: Firebase, UR1, UR2
 
 * *ID: FR2*
 Sign Up Button
 Description: The user may create an account with their email and password, or sign up with their Facebook or Google account
 Rationale: The user may create and save data.
-Dependency: Firebase, FD1
+Dependency: Firebase, UR2
     
 * *ID: FR3*
 Calendar Link
 Description: A static image of the Calendar linked to the user’s Calendar. It will redirect to 
 the login page if the user is not logged in.
 Rationale: The user may access their Calendar
-Dependency: Firebase, FD1, FD2
+Dependency: UR1
 
 * *ID: FR4*
 Task Board Link
 Description: A static image of the Task Board linked to the user’s Task Board. It will 
 redirect to the login page if the user is not logged in.
 Rationale: The user may access their Task Board
-Dependency: Firebase, FD1, FD2
+Dependency: UR1
 
 * *ID: FR5*
 Contact Us Form
 Description: Submission box prompting the user for their email, subject, and description
 Rationale: The user may contact the team with their issue or feedback
-Dependency: Firebase, FD1
+Dependency: Firebase, UR1
 
-* *ID: FR6*
-Login Button
-Description: Button linked to the login page
-Rationale: The user may log in/create an account
-Dependency: Firebase, FD1, FD2
-
-* *ID: FR7*
+* *ID: FR8*
 Display View
 Description: users are provided with a daily, weekly, or monthly view option.
 Rationale: users get to have more than one calendar view option
-Dependency: Firebase, FD1, FD2, FD3
+Dependency: Firebase, UR3
 
-* *ID: FR8*
+* *ID: FR9*
 Create Event
 Description: users can create event by setting date/time, title, and description
 Rationale: have events in the calendar
-Dependency: Firebase, FD1, FD2, FD3
+Dependency: Firebase, UR3
 	
-* *ID: FR9*
+* *ID: FR10*
 Alerts/Reminders
 Description: users can activate reminder and alert options when they create an event
 Rationale: get reminded of a deadline
-Dependency: Firebase, FD1, FD2, FD3, FD5
+Dependency: Firebase, UR3
 
-* *ID: FR10*
+* *ID: FR11*
 View Event
 Description: events in the calendar are shown in an enlarged pop-up window with description
 Rationale: get information about the event
-Dependency: Firebase, FD1, FD2, FD3
+Dependency: Firebase, UR3
 
-* *ID: FR11*
+* *ID: FR12*
 Copy
 Description: events can be copied and pasted to other dates/times
 Rationale: multiple occurrences of the same event
-Dependency: Firebase, FD1, FD2, FD3, FD5
+Dependency: Firebase, UR3
 
-* *ID: FR12*
+* *ID: FR13*
 Share
 Description: event can be shared with other users during/after its created
 Rationale: information is shareable
-Dependency: Firebase, FD1, FD2, FD3, FD5
+Dependency: Firebase, UR3
 
-* *ID: FR13*
+* *ID: FR14*
 Delete
 Description: events can be deleted 
 Rationale: remove unwanted/cancelled events
-Dependency: Firebase, FD1, FD2, FD3, FD5
+Dependency: Firebase, UR3
 
-* *ID: FR14*
+* *ID: FR15*
 Edit
 Description: events date/time, description, and title can be changed at any time
 Rationale: accommodate any required changes
-Dependency: Firebase, FD1, FD2, FD3, FD5
+Dependency: Firebase, UR3
 
-* *ID: FR15*
+* *ID: FR16*
 Progress Bar
 Description: shows the completion of daily tasks
 Rationale: help keep track of daily progress
-Dependency: Firebase, FD1, FD2, FD3
+Dependency: Firebase, UR3
 
-* *ID: FR16*
+* *ID: FR17*
 Menu Bar
 Description: the link to the calendar and home page
 Rationale: user can navigate between task page, calendar page and home page
-Dependency: Firebase, FD1, FD2, FD3, FD15
+Dependency: Firebase, UR1, UR3, UR4
 
-* *ID: FR17*
+* *ID: FR18*
 Navigation Buttons
 Description: navigate between months, weeks, days 
 Rationale: user can go to previous or next
-Dependency: Firebase, FD1, FD2, FD3
+Dependency: Firebase, UR3
 
-* *ID: FR18*
+* *ID: FR19*
 Create Tasks
 Description: new tasks can be created - connection to calendar is optional 
 Rationale: keep track of tasks that need to be completed
-Dependency: Firebase, FD1, FD2, FD15
+Dependency: Firebase, UR4
 	
-* *ID: FR19*
+* *ID: FR20*
 Estimated Time
 Description: shows the time remaining for the task to be completed
 Rationale: gives user an idea of how soon the tasks need to be done 
-Dependency: Firebase, FD1, FD2, FD4, FD16
+Dependency: Firebase, UR4
 
-* *ID: FR20*
+* *ID: FR21*
 Selected Tasks (View)
 Description: shows an enlarged view of the selected task
 Rationale: user can see more details about the task
-Dependency: Firebase, FD1, FD2, FD15
+Dependency: Firebase, UR4
 
-* *ID: FR21*
+* *ID: FR22*
 Create Category
 Description: create different categories like classes, sports, grocery, miscellaneous etc.
 Rationale: better organization of tasks
-Dependency: Firebase, FD1, FD2, FD15
+Dependency: Firebase, UR4
 
-* *ID: FR22*
+* *ID: FR23*
 Set Priority
 Description: user can set priority for their list of tasks
 Rationale: prioritize tasks based on urgency, importance, etc
-Dependency: Firebase, FD1, FD2, FD15
+Dependency: Firebase, UR4
 
-* *ID: FD23*
+* *ID: FD24*
 Span Category Button
 Description: the button expands to show all categories 
 Rationale: user can see all categories and access desired one
-Dependency: Firebase, FD1, FD2, FD15
+Dependency: Firebase, UR4
 
-* *ID: FD24*
+* *ID: FD25*
 Select Category
 Description: selected category is maximized and displayed on the screen
 Rationale: description and content of the selected category can be seen
-Dependency: Firebase, FD1, FD2, FD15
+Dependency: Firebase, UR4
 
 <h3> 3.3 Non-functional Requirements </h3>
-*ID: NFR1*
+* *ID: NFR1*
 Performance
 Description: Web Page is loaded based on the internet connection from the user, and depending on the webpage they are in, some pages may require more loading time depending on the content they display.
