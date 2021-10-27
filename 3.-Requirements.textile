@@ -7,7 +7,11 @@ View _Figure 5.2_ under section _"5. Diagrams"_ for a flowchart showing how the 
 <h3> 3.1.2 UI Requirements: </h3>
 * UI Requirements
 * Home Page 
-* Login Page 
+* *ID: UR1*
+Login Page
+Description: Prompt user to login or sign up in order to allow users to use the features of the website.
+Rationale: To store the user authentication and display the data previously saved by the user.
+Dependency: Firebase, FD2
 * Calendar Page 
 * Task Manager Page
 * About Us
