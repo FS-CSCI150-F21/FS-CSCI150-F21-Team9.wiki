@@ -4,7 +4,6 @@ Upon running the IP address, the window will display the home page with the log 
 
 View _Figure 5.2_ under section _"5. Diagrams"_ for a flowchart showing how the pages interact.
 
-<h3> 3.1.2 UI Requirements: </h3>
 * *ID: UR1*
 Home Page
 Description: Gives the user access to the Calendar and Task Board, provides the purpose of the application, and allows the user to contact our team
