@@ -9,6 +9,7 @@ _Figure 1_: The first page a new or returning user will see is the _home page_. 
 
 <h4> 5.1.2 Login Page </h4>
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/826b8738e6e4fd4191717c81cf4d7132331c9c0e/wiki-img/Screen%20Shot%202021-10-28%20at%202.30.30%20PM.png!
+!https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/826b8738e6e4fd4191717c81cf4d7132331c9c0e/wiki-img/Screen%20Shot%202021-10-28%20at%202.33.10%20PM.png!
 _Figure 2_: A returning user must sign in or sign up in the _login_ page before allowed access to their Calendar and Task Board.
 
 
