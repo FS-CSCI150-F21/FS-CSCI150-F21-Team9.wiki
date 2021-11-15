@@ -42,5 +42,7 @@ _Figure 5_: The flowchart above depicts how a user can iterate through the webpa
 <h3> 5.5 Sequence Diagrams </h3>
 
 <h4> 5.5.1 Calendar Sequence Diagram </h4>
+!https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/calendar_sequence_diagram.PNG?raw=true!
 
 <h4> 5.5.2 Task Board Sequence Diagram </h4>
+!https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/task_board_sequence_diagram.PNG?raw=true!
