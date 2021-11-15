@@ -38,3 +38,9 @@ _Figure 5_: The flowchart above depicts how a user can iterate through the webpa
 
 <h3> 5.4 Class Diagram </h3> 
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/ClassDiagram.PNG?raw=true!
+
+<h3> 5.5 Sequence Diagrams </h3>
+
+<h4> 5.5.1 Calendar Sequence Diagram </h4>
+
+<h4> 5.5.2 Task Board Sequence Diagram </h4>
