@@ -24,7 +24,7 @@ _Figure 4_: A returning user may view and edit their tasks under _Task Manager_.
 
 
 <h3> 5.2 Page Interaction Flowchart </h4>
-!https://raw.githubusercontent.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/main/wiki-img/Webpages%20Flowchart.PNG!
+!https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/b87040e9fa85653bc97d0f6aef6286281d240cfe/wiki-img/FlowChart.png!
 _Figure 5_: The flowchart above depicts how a user can iterate through the webpages. 
 
 
