@@ -38,7 +38,7 @@ _Figure 5_: The flowchart above depicts how a user can iterate through the webpa
 <h3> 5.5 Sequence Diagrams </h3>
 
 <h4> 5.5.1 Calendar Sequence Diagram </h4>
-!https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/calendar_sequence_diagram.PNG?raw=true!
+!https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/calendar_seq.PNG!
 The Calendar page allows users to either add an event or edit one. If the user chooses to add an event, the Calendar class will create a new event from the Event class which will then return the new event to the Calendar class, which then returns void. If the user chooses to edit an event, they may either edit or delete it. Should the user edit the event, the Calendar class will edit it through the Event class which will return the edited event to the Calendar class. Otherwise, the Calendar class will delete the event from the Event class which will then return void to the Calendar class which also returns void.
 
 
