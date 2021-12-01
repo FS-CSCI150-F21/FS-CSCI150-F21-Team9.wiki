@@ -66,109 +66,109 @@ Description: Submission box prompting the user for their email, subject, and des
 Rationale: The user may contact the team with their issue or feedback
 Dependency: Firebase, UR1
 
-* *ID: FR8*
+* *ID: FR6*
 Display View
 Description: users are provided with a daily, weekly, or monthly view option.
 Rationale: users get to have more than one calendar view option
 Dependency: Firebase, UR3
 
-* *ID: FR9*
+* *ID: FR7*
 Create Event
 Description: users can create event by setting date/time, title, and description
 Rationale: have events in the calendar
 Dependency: Firebase, UR3
 	
-* *ID: FR10*
+* *ID: FR8*
 Alerts/Reminders
 Description: users can activate reminder and alert options when they create an event
 Rationale: get reminded of a deadline
 Dependency: Firebase, UR3
 
-* *ID: FR11*
+* *ID: FR9*
 View Event
 Description: events in the calendar are shown in an enlarged pop-up window with description
 Rationale: get information about the event
 Dependency: Firebase, UR3
 
-* *ID: FR12*
+* *ID: FR10*
 Copy
 Description: events can be copied and pasted to other dates/times
 Rationale: multiple occurrences of the same event
 Dependency: Firebase, UR3
 
-* *ID: FR13*
+* *ID: FR11*
 Share
 Description: event can be shared with other users during/after its created
 Rationale: information is shareable
 Dependency: Firebase, UR3
 
-* *ID: FR14*
+* *ID: FR12*
 Delete
 Description: events can be deleted 
 Rationale: remove unwanted/cancelled events
 Dependency: Firebase, UR3
 
-* *ID: FR15*
+* *ID: FR13*
 Edit
 Description: events date/time, description, and title can be changed at any time
 Rationale: accommodate any required changes
 Dependency: Firebase, UR3
 
-* *ID: FR16*
+* *ID: FR14*
 Progress Bar
 Description: shows the completion of daily tasks
 Rationale: help keep track of daily progress
 Dependency: Firebase, UR3
 
-* *ID: FR17*
+* *ID: FR15*
 Menu Bar
 Description: the link to the calendar and home page
 Rationale: user can navigate between task page, calendar page and home page
 Dependency: Firebase, UR1, UR3, UR4
 
-* *ID: FR18*
+* *ID: FR16*
 Navigation Buttons
 Description: navigate between months, weeks, days 
 Rationale: user can go to previous or next
 Dependency: Firebase, UR3
 
-* *ID: FR19*
+* *ID: FR17*
 Create Tasks
 Description: new tasks can be created - connection to calendar is optional 
 Rationale: keep track of tasks that need to be completed
 Dependency: Firebase, UR4
 	
-* *ID: FR20*
+* *ID: FR18*
 Estimated Time
 Description: shows the time remaining for the task to be completed
 Rationale: gives user an idea of how soon the tasks need to be done 
 Dependency: Firebase, UR4
 
-* *ID: FR21*
+* *ID: FR19*
 Selected Tasks (View)
 Description: shows an enlarged view of the selected task
 Rationale: user can see more details about the task
 Dependency: Firebase, UR4
 
-* *ID: FR22*
+* *ID: FR20*
 Create Category
 Description: create different categories like classes, sports, grocery, miscellaneous etc.
 Rationale: better organization of tasks
 Dependency: Firebase, UR4
 
-* *ID: FR23*
+* *ID: FR21*
 Set Priority
 Description: user can set priority for their list of tasks
 Rationale: prioritize tasks based on urgency, importance, etc
 Dependency: Firebase, UR4
 
-* *ID: FD24*
+* *ID: FD22*
 Span Category Button
 Description: the button expands to show all categories 
 Rationale: user can see all categories and access desired one
 Dependency: Firebase, UR4
 
-* *ID: FD25*
+* *ID: FD23*
 Select Category
 Description: selected category is maximized and displayed on the screen
 Rationale: description and content of the selected category can be seen
