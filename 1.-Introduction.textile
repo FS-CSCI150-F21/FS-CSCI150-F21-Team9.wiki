@@ -11,5 +11,5 @@ When a user signs up with their Fresno State email, the web application will aut
 * *Task Board*: Allows users to create and store tasks. Users may create categories and organize their tasks into those categories (ex: Personal, Homework, Job Tasks). Users may color code their tasks by red, green, or yellow to organize them by priority within their categories. Users may also set (ECT) estimated completion times on their tasks. If the application finds a do time 
 * *Progress Bar* : A bar on the Calendar page that shows the completion of daily tasks and events. Intended to motivate users to complete their tasks.
 
-<h4> 1.4 Software Tools </h4>
+<h3> 1.4 Software Tools </h3>
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/tools.PNG!
