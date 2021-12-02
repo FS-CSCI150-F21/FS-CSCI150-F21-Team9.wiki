@@ -12,4 +12,5 @@ When a user signs up with their Fresno State email, the web application will aut
 * *Progress Bar* : A bar on the Calendar page that shows the completion of daily tasks and events. Intended to motivate users to complete their tasks.
 
 <h3> 1.4 Software Tools Required</h3>
+The following tools are required for this project:
 !https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team9/blob/main/wiki-img/tools.PNG!
